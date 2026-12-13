@@ -22,8 +22,8 @@
 
 ### Selected work
 
-- **[Lion Mode](https://bregoraxhimusa.dev/projects/lion-mode)**: A four-language site with Kosovo tax calculators and a back office the firm runs itself.
-- **[RahoPress](https://bregoraxhimusa.dev/projects/rahopress)**: A regional news site and newsroom CMS that drafts articles with AI and publishes them to Facebook, Instagram and Threads.
+- **[Lion Mode](https://bregoraxhimusa.dev/projects/lion-mode)**: A three-language site with Kosovo tax calculators and a back office the firm runs itself.
+- **[RahoPress](https://bregoraxhimusa.dev/projects/rahopress)**: A regional news site and newsroom CMS that drafts articles with AI and publishes them to Facebook and Instagram.
 - **[gegFM](https://bregoraxhimusa.dev/projects/gegfm)**: A public news site, a live radio player, and an admin CMS the editorial team runs themselves.
 - **[PutzPro](https://bregoraxhimusa.dev/projects/putzpro)**: A German-first site where a booking request arrives on WhatsApp already written.
 - **[Kroi](https://bregoraxhimusa.dev/projects/kroi)**: A personal radar for developer and AI news that scores, categorizes and rewrites each article in Albanian.
